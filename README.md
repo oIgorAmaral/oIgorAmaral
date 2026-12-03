@@ -11,6 +11,7 @@ Estudante de **Engenharia de Software** na Universidade Católica de Brasília (
 ### 🛠️ Tecnologias e Ferramentas
 
 **Back-end & Bancos de Dados**
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -19,12 +20,14 @@ Estudante de **Engenharia de Software** na Universidade Católica de Brasília (
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Front-end & Outras Linguagens**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 **Ferramentas & Infraestrutura**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -34,6 +37,6 @@ Estudante de **Engenharia de Software** na Universidade Católica de Brasília (
 ### 📊 Estatísticas no GitHub
 
 <div align="left">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=oIgorAmaral&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oIgorAmaral&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=oIgorAmaral&show_icons=true&theme=tokyonight&include_all_commits=true"/>
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=oIgorAmaral&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
